@@ -1,4 +1,4 @@
-GDG Week 1 Project.
-Yohanes Alemnew Demissie.
-Group: 5.
-This is my first web development project created as part of the GDG on Campus AASTU beginner web development track. I am learning HTML, Git, and GitHub to develop my web development skills.
+# gdg-week1-intro
+**Name:**Yohanes Alemnew Demissie.
+**Group:** 5.
+This is week 1 project. Set up the web development environment, created and formatted a starter HTML page, and practiced using Git and GitHub to manage and publish the project.
